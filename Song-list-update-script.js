@@ -1,46 +1,47 @@
-
 const fs = require('fs')
 const path = require('path')
 
-const audioDir = path.join(__dirname, 'Audio')
+const inputFile = path.join(__dirname, 'Song-files.json')
 const outputFile = path.join(__dirname, 'Song-list.json')
 
 // Cloudflare R2 public URL
 const R2_BASE_URL = 'https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev'
 
-const files = fs.readdirSync(audioDir)
+// Read audio filename inventory
+const audioFiles = JSON.parse(fs.readFileSync(inputFile, 'utf8'))
 
+const songs = audioFiles.map(filename => {
+    // Remove extension
+    const name = filename.replace(/\.mp3$/i, '')
+
+    // Remove BPM prefix (e.g. "146 Michael Morningstar" -> "Michael Morningstar")
+    const title = name.replace(/^\d+\s+/, '')
+
+    // Encode filenames for URLs, preserving folder separators
+    const audioURL = `${R2_BASE_URL}/Audio/${encodeURIComponent(filename)}`
+    const thumbnailURL = `${R2_BASE_URL}/Thumbnail/${encodeURIComponent(title + '.jpg')}`
+
+    return {
+        id: title,
+        title: title,
+        file: audioURL,
+        cover: thumbnailURL,
+        preload: 'none'
+    }
+})
+
+// Shuffle songs
 function shuffle(array) {
-  for (let i = array.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    const temp = array[i]
-    array[i] = array[j]
-    array[j] = temp
-  }
-  return array
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1))
+        ;[array[i], array[j]] = [array[j], array[i]]
+    }
+    return array
 }
 
-const songs = shuffle(
-    files
-        .filter(file => file.toLowerCase().endsWith('.mp3'))
-        .map(file => {
-            const base = file
-                .replace(/\.mp3$/i, '')
-                .replace(/^\d+\s*/, '') // removes "130 "
+shuffle(songs)
 
-            return {
-                id: base,
-                title: base,
-                file: `${R2_BASE_URL}/Audio/${encodeURIComponent(file)}`,
-                cover: `${R2_BASE_URL}/Thumbnail/${encodeURIComponent(base + '.jpg')}`,
-                preload: "none"
-            }
-        })
-)
+// Generate Song-list.json
+fs.writeFileSync(outputFile, JSON.stringify(songs, null, 4))
 
-fs.writeFileSync(outputFile, JSON.stringify(songs, null, 2))
-
-console.log("Song-list.json generated!")
-console.log("AUDIO DIR:", audioDir)
-console.log("FILES:", files)
-console.log("FILTERED:", files.filter(f => f.toLowerCase().endsWith('.mp3')))
+console.log(`Successfully generated Song-list.json with ${songs.length} songs.`)
