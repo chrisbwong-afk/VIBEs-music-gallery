@@ -11,6 +11,10 @@
     "title": "tf",
     "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20tf.mp3",
     "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/tf.jpg",
+    "id": "mayo",
+    "title": "mayo",
+    "file": "Audio/147 mayo.mp3",
+    "cover": "Thumbnail/mayo.jpg",
     "preload": "none"
   },
   {
@@ -18,9 +22,17 @@
     "title": "freaky wit it",
     "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20freaky%20wit%20it.mp3",
     "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/freaky%20wit%20it.jpg",
+    "id": "so back",
+    "title": "so back",
+    "file": "Audio/120 so back.mp3",
+    "cover": "Thumbnail/so back.jpg",
     "preload": "none"
   },
   {
+    "id": "2016",
+    "title": "2016",
+    "file": "Audio/145 2016.mp3",
+    "cover": "Thumbnail/2016.jpg",
     "id": "Michael Morningstar",
     "title": "Michael Morningstar",
     "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20Michael%20Morningstar.mp3",
@@ -28,6 +40,10 @@
     "preload": "none"
   },
   {
+    "id": "good times",
+    "title": "good times",
+    "file": "Audio/123 good times.mp3",
+    "cover": "Thumbnail/good times.jpg",
     "id": "Firefly",
     "title": "Firefly",
     "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20Firefly.mp3",
@@ -35,6 +51,10 @@
     "preload": "none"
   },
   {
+    "id": "goob",
+    "title": "goob",
+    "file": "Audio/106 goob.mp3",
+    "cover": "Thumbnail/goob.jpg",
     "id": "Throwback",
     "title": "Throwback",
     "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Throwback.mp3",
