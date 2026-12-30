@@ -1,1164 +1,9 @@
 [
     {
-        "id": "Now show me the rest",
-        "title": "Now show me the rest",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20Now%20show%20me%20the%20rest.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Now%20show%20me%20the%20rest.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Uncute",
-        "title": "Uncute",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/72%20Uncute.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Uncute.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Ngau Lam",
-        "title": "Ngau Lam",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20Ngau%20Lam.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Ngau%20Lam.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "pants down",
-        "title": "pants down",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/81%20pants%20down.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/pants%20down.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Mike U",
-        "title": "Mike U",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20Mike%20U.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Mike%20U.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Woop",
-        "title": "Woop",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/105%20Woop.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Woop.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Coulda toldya",
-        "title": "Coulda toldya",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/83%20Coulda%20toldya.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Coulda%20toldya.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Pina Colada",
-        "title": "Pina Colada",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/155%20Pina%20Colada.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Pina%20Colada.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "cOPiuM",
-        "title": "cOPiuM",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20cOPiuM.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/cOPiuM.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Ron stoppable",
-        "title": "Ron stoppable",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/105%20Ron%20stoppable.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Ron%20stoppable.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "golden week",
-        "title": "golden week",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20golden%20week.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/golden%20week.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Peanut butter",
-        "title": "Peanut butter",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20Peanut%20butter.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peanut%20butter.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Firefly",
-        "title": "Firefly",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20Firefly.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Firefly.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "ghastly",
-        "title": "ghastly",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/86%20ghastly.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ghastly.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Hello, Hello, hello, Um, uh, uh, um",
-        "title": "Hello, Hello, hello, Um, uh, uh, um",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20Hello%2C%20Hello%2C%20hello%2C%20Um%2C%20uh%2C%20uh%2C%20um.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Hello%2C%20Hello%2C%20hello%2C%20Um%2C%20uh%2C%20uh%2C%20um.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Double meat",
-        "title": "Double meat",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/79%20Double%20meat.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Double%20meat.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Sushi",
-        "title": "Sushi",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/148%20Sushi.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Sushi.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Super Brainz (in cursive)",
-        "title": "Super Brainz (in cursive)",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20Super%20Brainz%20(in%20cursive).mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Super%20Brainz%20(in%20cursive).jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Strum Bum Chum",
-        "title": "Strum Bum Chum",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20Strum%20Bum%20Chum.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Strum%20Bum%20Chum.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "3000 years",
-        "title": "3000 years",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%203000%20years.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/3000%20years.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "thanos killa",
-        "title": "thanos killa",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20thanos%20killa.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/thanos%20killa.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Hug",
-        "title": "Hug",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/165%20Hug.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Hug.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Hero",
-        "title": "Hero",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/75%20Hero.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Hero.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Peak",
-        "title": "Peak",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%20Peak.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "spain",
-        "title": "spain",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20spain.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/spain.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Michael Morningstar",
-        "title": "Michael Morningstar",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20Michael%20Morningstar.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Michael%20Morningstar.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "What a good guy",
-        "title": "What a good guy",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/141%20What%20a%20good%20guy.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/What%20a%20good%20guy.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "gayge",
-        "title": "gayge",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20gayge.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/gayge.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "freaky wit it",
-        "title": "freaky wit it",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20freaky%20wit%20it.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/freaky%20wit%20it.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "do i love you",
-        "title": "do i love you",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/88%20do%20i%20love%20you.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/do%20i%20love%20you.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "oh shite",
-        "title": "oh shite",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/153%20oh%20shite.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/oh%20shite.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Smashing",
-        "title": "Smashing",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/95%20Smashing.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Smashing.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "my boi stiff af",
-        "title": "my boi stiff af",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/140%20my%20boi%20stiff%20af.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/my%20boi%20stiff%20af.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "LaZ",
-        "title": "LaZ",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/96%20LaZ.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/LaZ.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "smell ya later",
-        "title": "smell ya later",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/89%20smell%20ya%20later.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/smell%20ya%20later.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "make a wish",
-        "title": "make a wish",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20make%20a%20wish.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/make%20a%20wish.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Stinky pete",
-        "title": "Stinky pete",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20Stinky%20pete.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Stinky%20pete.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "thick",
-        "title": "thick",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/149%20thick.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/thick.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "I believe in change",
-        "title": "I believe in change",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20I%20believe%20in%20change.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/I%20believe%20in%20change.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "reputation",
-        "title": "reputation",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20reputation.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/reputation.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "tig ol",
-        "title": "tig ol",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20tig%20ol.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/tig%20ol.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "邪悪な",
-        "title": "邪悪な",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/167%20%E9%82%AA%E6%82%AA%E3%81%AA.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/%E9%82%AA%E6%82%AA%E3%81%AA.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "2030",
-        "title": "2030",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/160%202030.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/2030.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "again",
-        "title": "again",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/147%20again.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/again.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Yee",
-        "title": "Yee",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/107%20Yee.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Yee.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "pless",
-        "title": "pless",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/72%20pless.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/pless.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Disc oRB",
-        "title": "Disc oRB",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/115%20Disc%20oRB.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Disc%20oRB.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "ame",
-        "title": "ame",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20ame.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ame.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Standby",
-        "title": "Standby",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20Standby.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Standby.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "2D",
-        "title": "2D",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/131%202D.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/2D.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "hazel",
-        "title": "hazel",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20hazel.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/hazel.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Training Wheels",
-        "title": "Training Wheels",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20Training%20Wheels.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Training%20Wheels.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "sitch",
-        "title": "sitch",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/72%20sitch.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/sitch.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "favourite Canadian",
-        "title": "favourite Canadian",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/135%20favourite%20Canadian.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/favourite%20Canadian.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "pero pero",
-        "title": "pero pero",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20pero%20pero.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/pero%20pero.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "shaq",
-        "title": "shaq",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/144%20shaq.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/shaq.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Beautiful but dangerous",
-        "title": "Beautiful but dangerous",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/104%20Beautiful%20but%20dangerous.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Beautiful%20but%20dangerous.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "byahhz",
-        "title": "byahhz",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20byahhz.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/byahhz.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "sip sip",
-        "title": "sip sip",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20sip%20sip.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/sip%20sip.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Shiver me Timbers",
-        "title": "Shiver me Timbers",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20Shiver%20me%20Timbers.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Shiver%20me%20Timbers.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Ye Old Taste",
-        "title": "Ye Old Taste",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20Ye%20Old%20Taste.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Ye%20Old%20Taste.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Peak 4",
-        "title": "Peak 4",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/132%20Peak%204.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak%204.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "virgin (lol)",
-        "title": "virgin (lol)",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/106%20virgin%20(lol).mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/virgin%20(lol).jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Swiss cheese 2",
-        "title": "Swiss cheese 2",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20Swiss%20cheese%202.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Swiss%20cheese%202.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "flapjack",
-        "title": "flapjack",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/131%20flapjack.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/flapjack.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Yo get on bro",
-        "title": "Yo get on bro",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20Yo%20get%20on%20bro.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Yo%20get%20on%20bro.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "chat",
-        "title": "chat",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20chat.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/chat.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "big uppies",
-        "title": "big uppies",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20big%20uppies.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/big%20uppies.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "so back",
-        "title": "so back",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20so%20back.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/so%20back.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "shmovement",
-        "title": "shmovement",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20shmovement.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/shmovement.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "WR",
-        "title": "WR",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/175%20WR.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/WR.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Peak 3",
-        "title": "Peak 3",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Peak%203.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak%203.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Officer, that man right there",
-        "title": "Officer, that man right there",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20Officer%2C%20that%20man%20right%20there.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Officer%2C%20that%20man%20right%20there.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Sardines",
-        "title": "Sardines",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/155%20Sardines.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Sardines.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "What if we held hands while everyone turned into orange juice",
-        "title": "What if we held hands while everyone turned into orange juice",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20What%20if%20we%20held%20hands%20while%20everyone%20turned%20into%20orange%20juice.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/What%20if%20we%20held%20hands%20while%20everyone%20turned%20into%20orange%20juice.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "free",
-        "title": "free",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20free.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/free.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "lived long enough",
-        "title": "lived long enough",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/109%20lived%20long%20enough.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/lived%20long%20enough.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "dvd corner",
-        "title": "dvd corner",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/115%20dvd%20corner.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/dvd%20corner.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Peak 2",
-        "title": "Peak 2",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/136%20Peak%202.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak%202.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Gene",
-        "title": "Gene",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20Gene.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Gene.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "KHana",
-        "title": "KHana",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20KHana.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/KHana.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "had diarrhea 4 this 1",
-        "title": "had diarrhea 4 this 1",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/112%20had%20diarrhea%204%20this%201.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/had%20diarrhea%204%20this%201.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Swiss cheese 1",
-        "title": "Swiss cheese 1",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20Swiss%20cheese%201.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Swiss%20cheese%201.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Three C",
-        "title": "Three C",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20Three%20C.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Three%20C.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Limon the homie",
-        "title": "Limon the homie",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20Limon%20the%20homie.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Limon%20the%20homie.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "oldge",
-        "title": "oldge",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/102%20oldge.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/oldge.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Football",
-        "title": "Football",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/99%20Football.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Football.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Golden age",
-        "title": "Golden age",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/150%20Golden%20age.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Golden%20age.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Talk of More E",
-        "title": "Talk of More E",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/108%20Talk%20of%20More%20E.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Talk%20of%20More%20E.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "chummy",
-        "title": "chummy",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20chummy.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/chummy.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "certified virgin",
-        "title": "certified virgin",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/195%20certified%20virgin.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/certified%20virgin.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "da rot bruh",
-        "title": "da rot bruh",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20da%20rot%20bruh.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/da%20rot%20bruh.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "good times",
-        "title": "good times",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20good%20times.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/good%20times.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "relax",
-        "title": "relax",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/181%20relax.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/relax.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Clenched cheeks",
-        "title": "Clenched cheeks",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Clenched%20cheeks.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Clenched%20cheeks.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "cozy",
-        "title": "cozy",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/98%20cozy.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/cozy.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "2016",
-        "title": "2016",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%202016.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/2016.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "yahtlatlazeez",
-        "title": "yahtlatlazeez",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/135%20yahtlatlazeez.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/yahtlatlazeez.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "King",
-        "title": "King",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/109%20King.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/King.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "real and true",
-        "title": "real and true",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/140%20real%20and%20true.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/real%20and%20true.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "goob",
-        "title": "goob",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/106%20goob.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/goob.jpg",
-        "preload": "none"
-    },
-    {
         "id": "preach king",
         "title": "preach king",
         "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/92%20preach%20king.mp3",
         "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/preach%20king.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "home",
-        "title": "home",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/102%20home.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/home.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "shamone",
-        "title": "shamone",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/184%20shamone.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/shamone.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "mayo",
-        "title": "mayo",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/147%20mayo.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/mayo.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Grass Knuckles",
-        "title": "Grass Knuckles",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/94%20Grass%20Knuckles.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Grass%20Knuckles.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "She got sauce",
-        "title": "She got sauce",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20She%20got%20sauce.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/She%20got%20sauce.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "B",
-        "title": "B",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20B.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/B.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "EEL JAY",
-        "title": "EEL JAY",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20EEL%20JAY.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/EEL%20JAY.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "1 | 7",
-        "title": "1 | 7",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/78%201%20%7C%207.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/1%20%7C%207.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Arbys",
-        "title": "Arbys",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/107%20Arbys.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Arbys.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "sycophant",
-        "title": "sycophant",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/156%20sycophant.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/sycophant.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "FuuuuUUuukashigi",
-        "title": "FuuuuUUuukashigi",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20FuuuuUUuukashigi.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/FuuuuUUuukashigi.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Blind",
-        "title": "Blind",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/87%20Blind.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Blind.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "patootie",
-        "title": "patootie",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/160%20patootie.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/patootie.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Goddamn",
-        "title": "Goddamn",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Goddamn.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Goddamn.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "DP",
-        "title": "DP",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20DP.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/DP.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Lee Kibum",
-        "title": "Lee Kibum",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20Lee%20Kibum.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Lee%20Kibum.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "caw",
-        "title": "caw",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/152%20caw.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/caw.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "drunk",
-        "title": "drunk",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20drunk.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/drunk.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "hip slop",
-        "title": "hip slop",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20hip%20slop.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/hip%20slop.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "boat car",
-        "title": "boat car",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20boat%20car.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/boat%20car.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "haha",
-        "title": "haha",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/67%20haha.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/haha.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Cruise",
-        "title": "Cruise",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/98%20Cruise.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Cruise.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Dommage",
-        "title": "Dommage",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20Dommage.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Dommage.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Drifted",
-        "title": "Drifted",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/156%20Drifted.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Drifted.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Throwback",
-        "title": "Throwback",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Throwback.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Throwback.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "日本語上手",
-        "title": "日本語上手",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/147%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E4%B8%8A%E6%89%8B.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/%E6%97%A5%E6%9C%AC%E8%AA%9E%E4%B8%8A%E6%89%8B.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Trunk",
-        "title": "Trunk",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20Trunk.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Trunk.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Thank you for everything",
-        "title": "Thank you for everything",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/131%20Thank%20you%20for%20everything.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Thank%20you%20for%20everything.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Super Chicken Parmesean Hero",
-        "title": "Super Chicken Parmesean Hero",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20Super%20Chicken%20Parmesean%20Hero.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Super%20Chicken%20Parmesean%20Hero.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "explosive climax",
-        "title": "explosive climax",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/106%20explosive%20climax.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/explosive%20climax.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "5 star review",
-        "title": "5 star review",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%205%20star%20review.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/5%20star%20review.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "bitchless",
-        "title": "bitchless",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/135%20bitchless.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/bitchless.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Fanslop",
-        "title": "Fanslop",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20Fanslop.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Fanslop.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "keep swimming",
-        "title": "keep swimming",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/80%20keep%20swimming.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/keep%20swimming.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "More than a phase",
-        "title": "More than a phase",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20More%20than%20a%20phase.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/More%20than%20a%20phase.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "tf",
-        "title": "tf",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20tf.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/tf.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "bat",
-        "title": "bat",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%20bat.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/bat.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "watch",
-        "title": "watch",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20watch.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/watch.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Swiss Cheese Critical Mass",
-        "title": "Swiss Cheese Critical Mass",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Swiss%20Cheese%20Critical%20Mass.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Swiss%20Cheese%20Critical%20Mass.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Redbull",
-        "title": "Redbull",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/160%20Redbull.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Redbull.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "seasonal confusion 2",
-        "title": "seasonal confusion 2",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20seasonal%20confusion%202.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/seasonal%20confusion%202.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "miss u",
-        "title": "miss u",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/95%20miss%20u.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/miss%20u.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Homophobic Barry",
-        "title": "Homophobic Barry",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%20Homophobic%20Barry.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Homophobic%20Barry.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Fever",
-        "title": "Fever",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20Fever.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Fever.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "ph = 14",
-        "title": "ph = 14",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20ph%20%3D%2014.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ph%20%3D%2014.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "The 1, First, Premier guy",
-        "title": "The 1, First, Premier guy",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/136%20The%201%2C%20First%2C%20Premier%20guy.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/The%201%2C%20First%2C%20Premier%20guy.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "finally",
-        "title": "finally",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20finally.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/finally.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Fuck spinners",
-        "title": "Fuck spinners",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/104%20Fuck%20spinners.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Fuck%20spinners.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "42:38",
-        "title": "42:38",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/92%2042%3A38.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/42%3A38.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "enderman",
-        "title": "enderman",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20enderman.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/enderman.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "ok",
-        "title": "ok",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20ok.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ok.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Oh",
-        "title": "Oh",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20Oh.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Oh.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Berries",
-        "title": "Berries",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20Berries.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Berries.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "if only",
-        "title": "if only",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20if%20only.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/if%20only.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "4 (H), 6 + HS",
-        "title": "4 (H), 6 + HS",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/98%204%20(H)%2C%206%20%2B%20HS.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/4%20(H)%2C%206%20%2B%20HS.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Lewda",
-        "title": "Lewda",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Lewda.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Lewda.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Lowers glasses",
-        "title": "Lowers glasses",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/115%20Lowers%20glasses.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Lowers%20glasses.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "atrium",
-        "title": "atrium",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20atrium.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/atrium.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "gAu to the beach",
-        "title": "gAu to the beach",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20gAu%20to%20the%20beach.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/gAu%20to%20the%20beach.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "nowhere to run",
-        "title": "nowhere to run",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/142%20nowhere%20to%20run.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/nowhere%20to%20run.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "0.01 Percent",
-        "title": "0.01 Percent",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/96%200.01%20Percent.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/0.01%20Percent.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Spicy",
-        "title": "Spicy",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/105%20Spicy.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Spicy.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Actually accurate",
-        "title": "Actually accurate",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20Actually%20accurate.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Actually%20accurate.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Threedux",
-        "title": "Threedux",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/114%20Threedux.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Threedux.jpg",
         "preload": "none"
     },
     {
@@ -1169,59 +14,17 @@
         "preload": "none"
     },
     {
-        "id": "Spiky",
-        "title": "Spiky",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/185%20Spiky.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Spiky.jpg",
+        "id": "Yo get on bro",
+        "title": "Yo get on bro",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20Yo%20get%20on%20bro.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Yo%20get%20on%20bro.jpg",
         "preload": "none"
     },
     {
-        "id": "fuck the haters",
-        "title": "fuck the haters",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20fuck%20the%20haters.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/fuck%20the%20haters.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Side character",
-        "title": "Side character",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/107%20Side%20character.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Side%20character.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Kneen",
-        "title": "Kneen",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/95%20Kneen.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Kneen.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Would bounce on it",
-        "title": "Would bounce on it",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20Would%20bounce%20on%20it.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Would%20bounce%20on%20it.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "b team",
-        "title": "b team",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/112%20b%20team.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/b%20team.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "one bad day",
-        "title": "one bad day",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20one%20bad%20day.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/one%20bad%20day.jpg",
-        "preload": "none"
-    },
-    {
-        "id": "Kegg",
-        "title": "Kegg",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20Kegg.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Kegg.jpg",
+        "id": "I believe in change",
+        "title": "I believe in change",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20I%20believe%20in%20change.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/I%20believe%20in%20change.jpg",
         "preload": "none"
     },
     {
@@ -1232,24 +35,171 @@
         "preload": "none"
     },
     {
-        "id": "never fail to disappoint",
-        "title": "never fail to disappoint",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/93%20never%20fail%20to%20disappoint.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/never%20fail%20to%20disappoint.jpg",
+        "id": "caw",
+        "title": "caw",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/152%20caw.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/caw.jpg",
         "preload": "none"
     },
     {
-        "id": "Gs",
-        "title": "Gs",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/126%20Gs.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Gs.jpg",
+        "id": "atrium",
+        "title": "atrium",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20atrium.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/atrium.jpg",
         "preload": "none"
     },
     {
-        "id": "oldf",
-        "title": "oldf",
-        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/127%20oldf.mp3",
-        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/oldf.jpg",
+        "id": "Oh",
+        "title": "Oh",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20Oh.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Oh.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "my boi stiff af",
+        "title": "my boi stiff af",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/140%20my%20boi%20stiff%20af.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/my%20boi%20stiff%20af.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Threedux",
+        "title": "Threedux",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/114%20Threedux.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Threedux.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "freaky wit it",
+        "title": "freaky wit it",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20freaky%20wit%20it.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/freaky%20wit%20it.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "1 | 7",
+        "title": "1 | 7",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/78%201%20%7C%207.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/1%20%7C%207.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "0.01 Percent",
+        "title": "0.01 Percent",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/96%200.01%20Percent.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/0.01%20Percent.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "relax",
+        "title": "relax",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/181%20relax.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/relax.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Arbys",
+        "title": "Arbys",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/107%20Arbys.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Arbys.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "She got sauce",
+        "title": "She got sauce",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20She%20got%20sauce.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/She%20got%20sauce.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "EEL JAY",
+        "title": "EEL JAY",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20EEL%20JAY.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/EEL%20JAY.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "nowhere to run",
+        "title": "nowhere to run",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/142%20nowhere%20to%20run.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/nowhere%20to%20run.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Uncute",
+        "title": "Uncute",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/72%20Uncute.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Uncute.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Coulda toldya",
+        "title": "Coulda toldya",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/83%20Coulda%20toldya.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Coulda%20toldya.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Spiky",
+        "title": "Spiky",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/185%20Spiky.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Spiky.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "goob",
+        "title": "goob",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/106%20goob.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/goob.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "fuck the haters",
+        "title": "fuck the haters",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20fuck%20the%20haters.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/fuck%20the%20haters.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Golden age",
+        "title": "Golden age",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/150%20Golden%20age.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Golden%20age.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "42꞉38",
+        "title": "42꞉38",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/92%2042%EA%9E%8938.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/42%EA%9E%8938.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "finally",
+        "title": "finally",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20finally.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/finally.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Super Chicken Parmesean Hero",
+        "title": "Super Chicken Parmesean Hero",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20Super%20Chicken%20Parmesean%20Hero.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Super%20Chicken%20Parmesean%20Hero.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Homophobic Barry",
+        "title": "Homophobic Barry",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%20Homophobic%20Barry.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Homophobic%20Barry.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "certified virgin",
+        "title": "certified virgin",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/195%20certified%20virgin.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/certified%20virgin.jpg",
         "preload": "none"
     },
     {
@@ -1260,6 +210,20 @@
         "preload": "none"
     },
     {
+        "id": "Football",
+        "title": "Football",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/99%20Football.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Football.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Stinky pete",
+        "title": "Stinky pete",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20Stinky%20pete.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Stinky%20pete.jpg",
+        "preload": "none"
+    },
+    {
         "id": "50",
         "title": "50",
         "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/99%2050.mp3",
@@ -1267,10 +231,1046 @@
         "preload": "none"
     },
     {
+        "id": "DP",
+        "title": "DP",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20DP.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/DP.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "shamone",
+        "title": "shamone",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/184%20shamone.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/shamone.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Ron stoppable",
+        "title": "Ron stoppable",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/105%20Ron%20stoppable.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Ron%20stoppable.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Redbull",
+        "title": "Redbull",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/160%20Redbull.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Redbull.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Drifted",
+        "title": "Drifted",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/156%20Drifted.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Drifted.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "oldge",
+        "title": "oldge",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/102%20oldge.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/oldge.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "ame",
+        "title": "ame",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20ame.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ame.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "haha",
+        "title": "haha",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/67%20haha.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/haha.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Peak",
+        "title": "Peak",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%20Peak.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Shiver me Timbers",
+        "title": "Shiver me Timbers",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20Shiver%20me%20Timbers.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Shiver%20me%20Timbers.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Blind",
+        "title": "Blind",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/87%20Blind.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Blind.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "gAu to the beach",
+        "title": "gAu to the beach",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20gAu%20to%20the%20beach.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/gAu%20to%20the%20beach.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Now show me the rest",
+        "title": "Now show me the rest",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20Now%20show%20me%20the%20rest.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Now%20show%20me%20the%20rest.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "邪悪な",
+        "title": "邪悪な",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/167%20%E9%82%AA%E6%82%AA%E3%81%AA.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/%E9%82%AA%E6%82%AA%E3%81%AA.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "drunk",
+        "title": "drunk",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20drunk.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/drunk.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "2016",
+        "title": "2016",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%202016.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/2016.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Dommage",
+        "title": "Dommage",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20Dommage.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Dommage.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "WR",
+        "title": "WR",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/175%20WR.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/WR.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "hip slop",
+        "title": "hip slop",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20hip%20slop.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/hip%20slop.jpg",
+        "preload": "none"
+    },
+    {
         "id": "Crimmas",
         "title": "Crimmas",
         "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20Crimmas.mp3",
         "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Crimmas.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "cozy",
+        "title": "cozy",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/98%20cozy.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/cozy.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Talk of More E",
+        "title": "Talk of More E",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/108%20Talk%20of%20More%20E.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Talk%20of%20More%20E.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Training Wheels",
+        "title": "Training Wheels",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/116%20Training%20Wheels.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Training%20Wheels.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "oh shite",
+        "title": "oh shite",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/153%20oh%20shite.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/oh%20shite.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Gene",
+        "title": "Gene",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20Gene.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Gene.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "If only",
+        "title": "If only",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20If%20only.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/If%20only.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Firefly",
+        "title": "Firefly",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20Firefly.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Firefly.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "virgin (lol)",
+        "title": "virgin (lol)",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/106%20virgin%20(lol).mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/virgin%20(lol).jpg",
+        "preload": "none"
+    },
+    {
+        "id": "King",
+        "title": "King",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/109%20King.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/King.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "chummy",
+        "title": "chummy",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20chummy.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/chummy.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "spain",
+        "title": "spain",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20spain.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/spain.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "never fail to disappoint",
+        "title": "never fail to disappoint",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/93%20never%20fail%20to%20disappoint.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/never%20fail%20to%20disappoint.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "sip sip",
+        "title": "sip sip",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20sip%20sip.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/sip%20sip.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "shmovement",
+        "title": "shmovement",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20shmovement.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/shmovement.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "B",
+        "title": "B",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20B.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/B.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Peak 2",
+        "title": "Peak 2",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/136%20Peak%202.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak%202.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "thanos killa",
+        "title": "thanos killa",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20thanos%20killa.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/thanos%20killa.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "big uppies",
+        "title": "big uppies",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20big%20uppies.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/big%20uppies.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "gayge",
+        "title": "gayge",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20gayge.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/gayge.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "watch",
+        "title": "watch",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20watch.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/watch.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Side character",
+        "title": "Side character",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/107%20Side%20character.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Side%20character.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Cruise",
+        "title": "Cruise",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/98%20Cruise.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Cruise.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Trunk",
+        "title": "Trunk",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20Trunk.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Trunk.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "sycophant",
+        "title": "sycophant",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/156%20sycophant.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/sycophant.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "flapjack",
+        "title": "flapjack",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/131%20flapjack.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/flapjack.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "dvd corner",
+        "title": "dvd corner",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/115%20dvd%20corner.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/dvd%20corner.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "FuuuuUUuukashigi",
+        "title": "FuuuuUUuukashigi",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20FuuuuUUuukashigi.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/FuuuuUUuukashigi.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "3000 years",
+        "title": "3000 years",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%203000%20years.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/3000%20years.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "ph = 14",
+        "title": "ph = 14",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20ph%20%3D%2014.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ph%20%3D%2014.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "miss u",
+        "title": "miss u",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/95%20miss%20u.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/miss%20u.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "free",
+        "title": "free",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20free.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/free.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "hazel",
+        "title": "hazel",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20hazel.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/hazel.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Hero",
+        "title": "Hero",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/75%20Hero.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Hero.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "explosive climax",
+        "title": "explosive climax",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/106%20explosive%20climax.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/explosive%20climax.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Sardines",
+        "title": "Sardines",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/155%20Sardines.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Sardines.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "tig ol",
+        "title": "tig ol",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20tig%20ol.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/tig%20ol.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Ngau Lam",
+        "title": "Ngau Lam",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20Ngau%20Lam.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Ngau%20Lam.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "real and true",
+        "title": "real and true",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/140%20real%20and%20true.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/real%20and%20true.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "make a wish",
+        "title": "make a wish",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20make%20a%20wish.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/make%20a%20wish.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "ok",
+        "title": "ok",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20ok.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ok.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Woop",
+        "title": "Woop",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/105%20Woop.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Woop.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "odlf",
+        "title": "odlf",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/127%20odlf.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/odlf.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "good times",
+        "title": "good times",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/123%20good%20times.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/good%20times.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Double meat",
+        "title": "Double meat",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/79%20Double%20meat.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Double%20meat.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "LaZ",
+        "title": "LaZ",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/96%20LaZ.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/LaZ.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "ghastly",
+        "title": "ghastly",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/86%20ghastly.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/ghastly.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "seasonal confusion 2",
+        "title": "seasonal confusion 2",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20seasonal%20confusion%202.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/seasonal%20confusion%202.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Fever",
+        "title": "Fever",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20Fever.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Fever.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "cOPiuM",
+        "title": "cOPiuM",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20cOPiuM.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/cOPiuM.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "favourite Canadian",
+        "title": "favourite Canadian",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/135%20favourite%20Canadian.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/favourite%20Canadian.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Michael Morningstar",
+        "title": "Michael Morningstar",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20Michael%20Morningstar.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Michael%20Morningstar.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "keep swimming",
+        "title": "keep swimming",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/80%20keep%20swimming.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/keep%20swimming.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Three C",
+        "title": "Three C",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20Three%20C.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Three%20C.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "pero pero",
+        "title": "pero pero",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20pero%20pero.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/pero%20pero.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "home",
+        "title": "home",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/102%20home.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/home.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Kneen",
+        "title": "Kneen",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/95%20Kneen.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Kneen.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Ye Old Taste",
+        "title": "Ye Old Taste",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/118%20Ye%20Old%20Taste.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Ye%20Old%20Taste.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "again",
+        "title": "again",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/147%20again.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/again.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Fuck spinners",
+        "title": "Fuck spinners",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/104%20Fuck%20spinners.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Fuck%20spinners.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "so back",
+        "title": "so back",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20so%20back.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/so%20back.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Actually accurate",
+        "title": "Actually accurate",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20Actually%20accurate.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Actually%20accurate.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "The 1, First, Premier guy",
+        "title": "The 1, First, Premier guy",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/136%20The%201%2C%20First%2C%20Premier%20guy.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/The%201%2C%20First%2C%20Premier%20guy.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "bitchless",
+        "title": "bitchless",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/135%20bitchless.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/bitchless.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "4 (H), 6 + HS",
+        "title": "4 (H), 6 + HS",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/98%204%20(H)%2C%206%20%2B%20HS.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/4%20(H)%2C%206%20%2B%20HS.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Peanut butter",
+        "title": "Peanut butter",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20Peanut%20butter.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peanut%20butter.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "2D",
+        "title": "2D",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/131%202D.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/2D.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "tf",
+        "title": "tf",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20tf.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/tf.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "one bad day",
+        "title": "one bad day",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20one%20bad%20day.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/one%20bad%20day.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Thank you for everything",
+        "title": "Thank you for everything",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/131%20Thank%20you%20for%20everything.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Thank%20you%20for%20everything.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "yahtlatlazeez",
+        "title": "yahtlatlazeez",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/135%20yahtlatlazeez.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/yahtlatlazeez.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Fanslop",
+        "title": "Fanslop",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20Fanslop.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Fanslop.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "KHana",
+        "title": "KHana",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20KHana.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/KHana.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "2030",
+        "title": "2030",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/160%202030.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/2030.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "had diarrhea 4 this 1",
+        "title": "had diarrhea 4 this 1",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/112%20had%20diarrhea%204%20this%201.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/had%20diarrhea%204%20this%201.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "b team",
+        "title": "b team",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/112%20b%20team.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/b%20team.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Lee Kibum",
+        "title": "Lee Kibum",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20Lee%20Kibum.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Lee%20Kibum.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "chat",
+        "title": "chat",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20chat.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/chat.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Swiss cheese 2",
+        "title": "Swiss cheese 2",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20Swiss%20cheese%202.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Swiss%20cheese%202.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "5 star review",
+        "title": "5 star review",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%205%20star%20review.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/5%20star%20review.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "More than a phase",
+        "title": "More than a phase",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20More%20than%20a%20phase.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/More%20than%20a%20phase.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "pants down",
+        "title": "pants down",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/81%20pants%20down.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/pants%20down.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "do i love you",
+        "title": "do i love you",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/88%20do%20i%20love%20you.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/do%20i%20love%20you.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Limon the homie",
+        "title": "Limon the homie",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/100%20Limon%20the%20homie.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Limon%20the%20homie.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Grass Knuckles",
+        "title": "Grass Knuckles",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/94%20Grass%20Knuckles.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Grass%20Knuckles.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "byahhz",
+        "title": "byahhz",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/85%20byahhz.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/byahhz.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Berries",
+        "title": "Berries",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20Berries.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Berries.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "boat car",
+        "title": "boat car",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20boat%20car.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/boat%20car.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "reputation",
+        "title": "reputation",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/110%20reputation.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/reputation.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Mike U",
+        "title": "Mike U",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20Mike%20U.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Mike%20U.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "日本語上手",
+        "title": "日本語上手",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/147%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E4%B8%8A%E6%89%8B.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/%E6%97%A5%E6%9C%AC%E8%AA%9E%E4%B8%8A%E6%89%8B.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Standby",
+        "title": "Standby",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/133%20Standby.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Standby.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Strum Bum Chum",
+        "title": "Strum Bum Chum",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20Strum%20Bum%20Chum.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Strum%20Bum%20Chum.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Disc oRB",
+        "title": "Disc oRB",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/115%20Disc%20oRB.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Disc%20oRB.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Super Brainz (in cursive)",
+        "title": "Super Brainz (in cursive)",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/120%20Super%20Brainz%20(in%20cursive).mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Super%20Brainz%20(in%20cursive).jpg",
+        "preload": "none"
+    },
+    {
+        "id": "lived long enough",
+        "title": "lived long enough",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/109%20lived%20long%20enough.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/lived%20long%20enough.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "enderman",
+        "title": "enderman",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/90%20enderman.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/enderman.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Lowers glasses",
+        "title": "Lowers glasses",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/115%20Lowers%20glasses.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Lowers%20glasses.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Beautiful but dangerous",
+        "title": "Beautiful but dangerous",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/104%20Beautiful%20but%20dangerous.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Beautiful%20but%20dangerous.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Hello, Hello, hello, Um, uh, uh, um",
+        "title": "Hello, Hello, hello, Um, uh, uh, um",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/146%20Hello%2C%20Hello%2C%20hello%2C%20Um%2C%20uh%2C%20uh%2C%20um.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Hello%2C%20Hello%2C%20hello%2C%20Um%2C%20uh%2C%20uh%2C%20um.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Hug",
+        "title": "Hug",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/165%20Hug.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Hug.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Spicy",
+        "title": "Spicy",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/105%20Spicy.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Spicy.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Throwback",
+        "title": "Throwback",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Throwback.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Throwback.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Peak 4",
+        "title": "Peak 4",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/132%20Peak%204.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak%204.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Pina Colada",
+        "title": "Pina Colada",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/155%20Pina%20Colada.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Pina%20Colada.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Kegg",
+        "title": "Kegg",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/164%20Kegg.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Kegg.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Yee",
+        "title": "Yee",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/107%20Yee.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Yee.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "bat",
+        "title": "bat",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/145%20bat.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/bat.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "sitch",
+        "title": "sitch",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/72%20sitch.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/sitch.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Clenched cheeks",
+        "title": "Clenched cheeks",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Clenched%20cheeks.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Clenched%20cheeks.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "pless",
+        "title": "pless",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/72%20pless.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/pless.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Gs",
+        "title": "Gs",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/126%20Gs.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Gs.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Sushi",
+        "title": "Sushi",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/148%20Sushi.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Sushi.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Swiss Cheese Critical Mass",
+        "title": "Swiss Cheese Critical Mass",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Swiss%20Cheese%20Critical%20Mass.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Swiss%20Cheese%20Critical%20Mass.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Goddamn",
+        "title": "Goddamn",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Goddamn.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Goddamn.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "What a good guy",
+        "title": "What a good guy",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/141%20What%20a%20good%20guy.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/What%20a%20good%20guy.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "What if we held hands while everyone turned into orange juice",
+        "title": "What if we held hands while everyone turned into orange juice",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/128%20What%20if%20we%20held%20hands%20while%20everyone%20turned%20into%20orange%20juice.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/What%20if%20we%20held%20hands%20while%20everyone%20turned%20into%20orange%20juice.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Officer, that man right there",
+        "title": "Officer, that man right there",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20Officer%2C%20that%20man%20right%20there.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Officer%2C%20that%20man%20right%20there.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "mayo",
+        "title": "mayo",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/147%20mayo.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/mayo.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Peak 3",
+        "title": "Peak 3",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Peak%203.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Peak%203.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "shaq",
+        "title": "shaq",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/144%20shaq.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/shaq.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "golden week",
+        "title": "golden week",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20golden%20week.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/golden%20week.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Would bounce on it",
+        "title": "Would bounce on it",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/125%20Would%20bounce%20on%20it.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Would%20bounce%20on%20it.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Lewda",
+        "title": "Lewda",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/122%20Lewda.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Lewda.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "thick",
+        "title": "thick",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/149%20thick.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/thick.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "da rot bruh",
+        "title": "da rot bruh",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/130%20da%20rot%20bruh.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/da%20rot%20bruh.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "smell ya later",
+        "title": "smell ya later",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/89%20smell%20ya%20later.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/smell%20ya%20later.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Swiss cheese 1",
+        "title": "Swiss cheese 1",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/124%20Swiss%20cheese%201.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Swiss%20cheese%201.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "patootie",
+        "title": "patootie",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/160%20patootie.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/patootie.jpg",
+        "preload": "none"
+    },
+    {
+        "id": "Smashing",
+        "title": "Smashing",
+        "file": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Audio/95%20Smashing.mp3",
+        "cover": "https://pub-a9192d1c9f394f8f8df215f2ca80c390.r2.dev/Thumbnail/Smashing.jpg",
         "preload": "none"
     }
 ]
