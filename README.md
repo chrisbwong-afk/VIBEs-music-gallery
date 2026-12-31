@@ -23,6 +23,7 @@ The project supports features such as shuffle playback, looping, autoplay, volum
 - Built-in help panel with full keyboard shortcut support
 - Keyboard shortcuts for fast navigation and playback control
 - Download current track functionality
+- Cloudflare based storage of audio and thumbnail files
 
 ---
 
@@ -52,6 +53,7 @@ The project supports features such as shuffle playback, looping, autoplay, volum
 - Lucide Icons
 - HTML5 Audio API
 - DOM Manipulation
+- Cloudflare Bucket Storage
 
 ---
 
